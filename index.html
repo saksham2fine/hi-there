@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Say Yes 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- SVG CHARACTER -->
+    <svg id="character" class="character" viewBox="0 0 200 200">
+      <!-- head -->
+      <circle cx="100" cy="100" r="60" fill="#FFD6E8"/>
+      <!-- eyes -->
+      <circle cx="80" cy="90" r="6" fill="#333"/>
+      <circle cx="120" cy="90" r="6" fill="#333"/>
+      <!-- mouth -->
+      <path id="mouth" d="M80 120 Q100 130 120 120"
+            stroke="#333" stroke-width="4" fill="none"/>
+    </svg>
+
+    <h1>Will you be my valentine 💕</h1>
+
+    <div class="buttons">
+      <button class="yes-button" onclick="handleYesClick()">Yes 💖</button>
+      <button class="no-button" onclick="handleNoClick()">No 😭</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
